@@ -1,0 +1,9 @@
+{
+  "name": "dc-ide-test",
+  "scripts": {
+    "test": "node test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10"
+  }
+}
